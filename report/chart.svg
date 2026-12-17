@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" font-family="system-ui, -apple-system, Segoe UI, sans-serif" role="img" aria-label="Comparação de NDCG@10, MRR e Recall@20 entre os modos de busca">
+<rect width="720" height="380" fill="#ffffff"/>
+<text x="48" y="26" font-size="17" font-weight="600" fill="#1c1917">Busca tradicional vs. híbrida — mesmas 32 consultas</text>
+<rect x="48" y="40" width="11" height="11" rx="2" fill="#a8a29e"/>
+<text x="64" y="50" font-size="12" fill="#44403c">full-text (baseline)</text>
+<rect x="214" y="40" width="11" height="11" rx="2" fill="#6ee7b7"/>
+<text x="230" y="50" font-size="12" fill="#44403c">vetorial</text>
+<rect x="296" y="40" width="11" height="11" rx="2" fill="#059669"/>
+<text x="312" y="50" font-size="12" fill="#44403c">híbrida (RRF)</text>
+<line x1="48" x2="696" y1="324" y2="324" stroke="#e7e5e4"/>
+<text x="40" y="328" font-size="11" text-anchor="end" fill="#78716c">0.00</text>
+<line x1="48" x2="696" y1="259" y2="259" stroke="#e7e5e4"/>
+<text x="40" y="263" font-size="11" text-anchor="end" fill="#78716c">0.25</text>
+<line x1="48" x2="696" y1="194" y2="194" stroke="#e7e5e4"/>
+<text x="40" y="198" font-size="11" text-anchor="end" fill="#78716c">0.50</text>
+<line x1="48" x2="696" y1="129" y2="129" stroke="#e7e5e4"/>
+<text x="40" y="133" font-size="11" text-anchor="end" fill="#78716c">0.75</text>
+<line x1="48" x2="696" y1="64" y2="64" stroke="#e7e5e4"/>
+<text x="40" y="68" font-size="11" text-anchor="end" fill="#78716c">1.00</text>
+<rect x="86" y="152.79369122032284" width="44" height="171.2063087796772" rx="3" fill="#a8a29e"><title>full-text (baseline) — NDCG@10: 0.658</title></rect>
+<text x="108" y="147.79369122032284" font-size="11" text-anchor="middle" fill="#292524">0.66</text>
+<rect x="134" y="137.06019672480568" width="44" height="186.93980327519432" rx="3" fill="#6ee7b7"><title>vetorial — NDCG@10: 0.719</title></rect>
+<text x="156" y="132.06019672480568" font-size="11" text-anchor="middle" fill="#292524">0.72</text>
+<rect x="182" y="135.35361805972002" width="44" height="188.64638194028" rx="3" fill="#059669"><title>híbrida (RRF) — NDCG@10: 0.726</title></rect>
+<text x="204" y="130.35361805972002" font-size="11" text-anchor="middle" fill="#292524">0.73</text>
+<text x="156" y="346" font-size="13" font-weight="600" text-anchor="middle" fill="#292524">NDCG@10</text>
+<rect x="302" y="139.75595238095235" width="44" height="184.24404761904762" rx="3" fill="#a8a29e"><title>full-text (baseline) — MRR: 0.709</title></rect>
+<text x="324" y="134.75595238095235" font-size="11" text-anchor="middle" fill="#292524">0.71</text>
+<rect x="350" y="127.64583333333331" width="44" height="196.35416666666669" rx="3" fill="#6ee7b7"><title>vetorial — MRR: 0.755</title></rect>
+<text x="372" y="122.64583333333331" font-size="11" text-anchor="middle" fill="#292524">0.76</text>
+<rect x="398" y="127.83928571428572" width="44" height="196.16071428571428" rx="3" fill="#059669"><title>híbrida (RRF) — MRR: 0.754</title></rect>
+<text x="420" y="122.83928571428572" font-size="11" text-anchor="middle" fill="#292524">0.75</text>
+<text x="372" y="346" font-size="13" font-weight="600" text-anchor="middle" fill="#292524">MRR</text>
+<rect x="518" y="294.25414228270097" width="44" height="29.745857717299025" rx="3" fill="#a8a29e"><title>full-text (baseline) — Recall@20: 0.114</title></rect>
+<text x="540" y="289.25414228270097" font-size="11" text-anchor="middle" fill="#292524">0.11</text>
+<rect x="566" y="282.5281946651903" width="44" height="41.47180533480968" rx="3" fill="#6ee7b7"><title>vetorial — Recall@20: 0.160</title></rect>
+<text x="588" y="277.5281946651903" font-size="11" text-anchor="middle" fill="#292524">0.16</text>
+<rect x="614" y="281.72817936954675" width="44" height="42.27182063045322" rx="3" fill="#059669"><title>híbrida (RRF) — Recall@20: 0.163</title></rect>
+<text x="636" y="276.72817936954675" font-size="11" text-anchor="middle" fill="#292524">0.16</text>
+<text x="588" y="346" font-size="13" font-weight="600" text-anchor="middle" fill="#292524">Recall@20</text>
+<text x="48" y="368" font-size="11" fill="#78716c">Catálogo sintético de 5 mil produtos · julgamentos graduados 0–3 · detalhes em report/eval.md</text>
+</svg>

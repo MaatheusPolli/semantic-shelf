@@ -1,0 +1,818 @@
+[
+  {
+    "name": "full-text (baseline)",
+    "ndcg10": 0.6584858029987584,
+    "mrr": 0.7086309523809524,
+    "recall20": 0.11440714506653471,
+    "p50Ms": 8.320099999999911,
+    "p95Ms": 14.178400000000238,
+    "byKind": {
+      "lexical": 1,
+      "semantica": 0.42379137960387825,
+      "digitacao": 0.6950477058805404,
+      "filtro": 0.8014351261641486
+    },
+    "queries": [
+      {
+        "q": "tênis de corrida leve azul",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.29850746268656714,
+        "ms": 14.178400000000238
+      },
+      {
+        "q": "sapato pra academia",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 8.89280000000008
+      },
+      {
+        "q": "notebook barato pra faculdade",
+        "kind": "semantica",
+        "ndcg10": 0.3315072282554974,
+        "rr": 1,
+        "recall20": 0.028846153846153848,
+        "ms": 8.313200000000052
+      },
+      {
+        "q": "laptop para programar",
+        "kind": "semantica",
+        "ndcg10": 0.45707405314905164,
+        "rr": 1,
+        "recall20": 0.03571428571428571,
+        "ms": 7.103500000000167
+      },
+      {
+        "q": "fone para jogar",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 6.554000000000087
+      },
+      {
+        "q": "fritadeira sem óleo",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 8.78710000000001
+      },
+      {
+        "q": "cadeira confortável para home office",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.09174311926605505,
+        "ms": 12.683199999999943
+      },
+      {
+        "q": "celular com câmera boa",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.12121212121212122,
+        "ms": 11.725799999999708
+      },
+      {
+        "q": "roupa para correr",
+        "kind": "semantica",
+        "ndcg10": 0.6750619528998459,
+        "rr": 1,
+        "recall20": 0.03582089552238806,
+        "ms": 8.8104000000003
+      },
+      {
+        "q": "blusa de frio",
+        "kind": "semantica",
+        "ndcg10": 0.15176219107803537,
+        "rr": 0.16666666666666666,
+        "recall20": 0.01904761904761905,
+        "ms": 6.0966999999996005
+      },
+      {
+        "q": "presente para quem faz yoga",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.06097560975609756,
+        "ms": 8.545599999999922
+      },
+      {
+        "q": "notbook dell",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.24390243902439024,
+        "ms": 7.218000000000302
+      },
+      {
+        "q": "tenis nike 42",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.2247191011235955,
+        "ms": 10.139100000000326
+      },
+      {
+        "q": "air fryer até 300 reais",
+        "kind": "filtro",
+        "ndcg10": 0.20574050465659433,
+        "rr": 0.14285714285714285,
+        "recall20": 0.2,
+        "ms": 13.412400000000162
+      },
+      {
+        "q": "mouse sem fio",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10810810810810811,
+        "ms": 7.458600000000388
+      },
+      {
+        "q": "sapato social para casamento",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.03558718861209965,
+        "ms": 11.036400000000413
+      },
+      {
+        "q": "garrafa para manter água gelada",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 16.94569999999976
+      },
+      {
+        "q": "teclado silencioso para escrever",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.18691588785046728,
+        "ms": 8.320099999999911
+      },
+      {
+        "q": "celular samsung 256gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20833333333333334,
+        "ms": 8.13989999999967
+      },
+      {
+        "q": "algo para cozinhar arroz",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 7.079099999999926
+      },
+      {
+        "q": "máquina de fazer café",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 11.128499999999804
+      },
+      {
+        "q": "equipamento para treinar em casa",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 9.124499999999898
+      },
+      {
+        "q": "mesa pro computador",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.16,
+        "ms": 6.653700000000299
+      },
+      {
+        "q": "câmera para reunião online",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 12.172900000000027
+      },
+      {
+        "q": "notebook gamer 32gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.07547169811320754,
+        "ms": 7.611700000000383
+      },
+      {
+        "q": "liquidificador potente",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.23255813953488372,
+        "ms": 7.266100000000279
+      },
+      {
+        "q": "camiseta que seca rápido",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10471204188481675,
+        "ms": 10.015800000000127
+      },
+      {
+        "q": "tênis confortável para caminhada",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.056818181818181816,
+        "ms": 12.36889999999994
+      },
+      {
+        "q": "poltrona para sala",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.1941747572815534,
+        "ms": 6.303599999999733
+      },
+      {
+        "q": "celular barato",
+        "kind": "semantica",
+        "ndcg10": 0.1652566482796215,
+        "rr": 0.16666666666666666,
+        "recall20": 0.025423728813559324,
+        "ms": 6.087100000000191
+      },
+      {
+        "q": "liquidificadr mondial",
+        "kind": "digitacao",
+        "ndcg10": 0.085143117641621,
+        "rr": 0.2,
+        "recall20": 0.3333333333333333,
+        "ms": 6.902700000000095
+      },
+      {
+        "q": "cadeira gamer reclinavel",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.17094017094017094,
+        "ms": 7.49389999999994
+      }
+    ]
+  },
+  {
+    "name": "vetorial",
+    "ndcg10": 0.718999243366132,
+    "mrr": 0.7552083333333334,
+    "recall20": 0.15950694359542184,
+    "p50Ms": 10.46329999999989,
+    "p95Ms": 21.574099999999817,
+    "byKind": {
+      "lexical": 0.9763088454052559,
+      "semantica": 0.4513247611918076,
+      "digitacao": 1,
+      "filtro": 1
+    },
+    "queries": [
+      {
+        "q": "tênis de corrida leve azul",
+        "kind": "lexical",
+        "ndcg10": 0.8413117128178323,
+        "rr": 1,
+        "recall20": 0.2835820895522388,
+        "ms": 18.752800000000207
+      },
+      {
+        "q": "sapato pra academia",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 14.357899999999972
+      },
+      {
+        "q": "notebook barato pra faculdade",
+        "kind": "semantica",
+        "ndcg10": 0.21005565912457883,
+        "rr": 0.16666666666666666,
+        "recall20": 0.028846153846153848,
+        "ms": 15.56860000000006
+      },
+      {
+        "q": "laptop para programar",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.05102040816326531,
+        "ms": 10.533399999999801
+      },
+      {
+        "q": "fone para jogar",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 24.503600000000006
+      },
+      {
+        "q": "fritadeira sem óleo",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 21.574099999999817
+      },
+      {
+        "q": "cadeira confortável para home office",
+        "kind": "lexical",
+        "ndcg10": 0.94546789582947,
+        "rr": 1,
+        "recall20": 0.0779816513761468,
+        "ms": 12.341699999999946
+      },
+      {
+        "q": "celular com câmera boa",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.12121212121212122,
+        "ms": 11.008400000000165
+      },
+      {
+        "q": "roupa para correr",
+        "kind": "semantica",
+        "ndcg10": 0.7241528458281337,
+        "rr": 1,
+        "recall20": 0.04477611940298507,
+        "ms": 15.976000000000113
+      },
+      {
+        "q": "blusa de frio",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 16.05300000000034
+      },
+      {
+        "q": "presente para quem faz yoga",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.06097560975609756,
+        "ms": 16.20699999999988
+      },
+      {
+        "q": "notbook dell",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.24390243902439024,
+        "ms": 2.151900000000296
+      },
+      {
+        "q": "tenis nike 42",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.2247191011235955,
+        "ms": 1.711699999999837
+      },
+      {
+        "q": "air fryer até 300 reais",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 1,
+        "ms": 9.96560000000045
+      },
+      {
+        "q": "mouse sem fio",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10810810810810811,
+        "ms": 10.46329999999989
+      },
+      {
+        "q": "sapato social para casamento",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.03558718861209965,
+        "ms": 10.152199999999993
+      },
+      {
+        "q": "garrafa para manter água gelada",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 16.473599999999806
+      },
+      {
+        "q": "teclado silencioso para escrever",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.18691588785046728,
+        "ms": 9.859699999999975
+      },
+      {
+        "q": "celular samsung 256gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20833333333333334,
+        "ms": 0.9539999999997235
+      },
+      {
+        "q": "algo para cozinhar arroz",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 15.611000000000331
+      },
+      {
+        "q": "máquina de fazer café",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 12.398499999999785
+      },
+      {
+        "q": "equipamento para treinar em casa",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 9.697599999999966
+      },
+      {
+        "q": "mesa pro computador",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.16,
+        "ms": 9.747600000000148
+      },
+      {
+        "q": "câmera para reunião online",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 11.660600000000159
+      },
+      {
+        "q": "notebook gamer 32gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.07547169811320754,
+        "ms": 9.461499999999887
+      },
+      {
+        "q": "liquidificador potente",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.23255813953488372,
+        "ms": 10.379299999999603
+      },
+      {
+        "q": "camiseta que seca rápido",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10471204188481675,
+        "ms": 14.517700000000332
+      },
+      {
+        "q": "tênis confortável para caminhada",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.056818181818181816,
+        "ms": 10.181999999999789
+      },
+      {
+        "q": "poltrona para sala",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.1941747572815534,
+        "ms": 9.156100000000151
+      },
+      {
+        "q": "celular barato",
+        "kind": "semantica",
+        "ndcg10": 0.2869876741162093,
+        "rr": 1,
+        "recall20": 0.025423728813559324,
+        "ms": 9.76339999999982
+      },
+      {
+        "q": "liquidificadr mondial",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 1,
+        "ms": 0.9298999999991793
+      },
+      {
+        "q": "cadeira gamer reclinavel",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.17094017094017094,
+        "ms": 9.173600000000079
+      }
+    ]
+  },
+  {
+    "name": "híbrida (RRF)",
+    "ndcg10": 0.7255630074626154,
+    "mrr": 0.7544642857142857,
+    "recall20": 0.16258392550174317,
+    "p50Ms": 23.161399999999958,
+    "p95Ms": 31.961299999999937,
+    "byKind": {
+      "lexical": 1,
+      "semantica": 0.45112601492523063,
+      "digitacao": 1,
+      "filtro": 1
+    },
+    "queries": [
+      {
+        "q": "tênis de corrida leve azul",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.29850746268656714,
+        "ms": 28.73529999999937
+      },
+      {
+        "q": "sapato pra academia",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 24.22609999999986
+      },
+      {
+        "q": "notebook barato pra faculdade",
+        "kind": "semantica",
+        "ndcg10": 0.32476545654821254,
+        "rr": 0.5,
+        "recall20": 0.019230769230769232,
+        "ms": 33.76580000000013
+      },
+      {
+        "q": "laptop para programar",
+        "kind": "semantica",
+        "ndcg10": 0.775892532325056,
+        "rr": 1,
+        "recall20": 0.04081632653061224,
+        "ms": 23.161399999999958
+      },
+      {
+        "q": "fone para jogar",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 28.61740000000009
+      },
+      {
+        "q": "fritadeira sem óleo",
+        "kind": "semantica",
+        "ndcg10": 0.44510108735750964,
+        "rr": 0.5,
+        "recall20": 0.12195121951219512,
+        "ms": 28.834200000000237
+      },
+      {
+        "q": "cadeira confortável para home office",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.09174311926605505,
+        "ms": 26.407799999999952
+      },
+      {
+        "q": "celular com câmera boa",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.12121212121212122,
+        "ms": 23.430200000000696
+      },
+      {
+        "q": "roupa para correr",
+        "kind": "semantica",
+        "ndcg10": 0.5084388991159516,
+        "rr": 1,
+        "recall20": 0.020895522388059702,
+        "ms": 29.733100000000377
+      },
+      {
+        "q": "blusa de frio",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 27.473800000000665
+      },
+      {
+        "q": "presente para quem faz yoga",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.06097560975609756,
+        "ms": 23.46929999999975
+      },
+      {
+        "q": "notbook dell",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.24390243902439024,
+        "ms": 1.7213000000001557
+      },
+      {
+        "q": "tenis nike 42",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.2247191011235955,
+        "ms": 1.6664999999993597
+      },
+      {
+        "q": "air fryer até 300 reais",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 1,
+        "ms": 12.814400000000205
+      },
+      {
+        "q": "mouse sem fio",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10810810810810811,
+        "ms": 16.17370000000028
+      },
+      {
+        "q": "sapato social para casamento",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.03558718861209965,
+        "ms": 20.009000000000015
+      },
+      {
+        "q": "garrafa para manter água gelada",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 26.104599999999664
+      },
+      {
+        "q": "teclado silencioso para escrever",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.18691588785046728,
+        "ms": 19.44170000000031
+      },
+      {
+        "q": "celular samsung 256gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20833333333333334,
+        "ms": 1.9954999999999927
+      },
+      {
+        "q": "algo para cozinhar arroz",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.20408163265306123,
+        "ms": 24.498499999999694
+      },
+      {
+        "q": "máquina de fazer café",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 12.367400000000089
+      },
+      {
+        "q": "equipamento para treinar em casa",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 20.024199999999837
+      },
+      {
+        "q": "mesa pro computador",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.16,
+        "ms": 17.889799999999923
+      },
+      {
+        "q": "câmera para reunião online",
+        "kind": "semantica",
+        "ndcg10": 0,
+        "rr": 0,
+        "recall20": 0,
+        "ms": 19.878899999999703
+      },
+      {
+        "q": "notebook gamer 32gb",
+        "kind": "filtro",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.07547169811320754,
+        "ms": 23.350799999999253
+      },
+      {
+        "q": "liquidificador potente",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.23255813953488372,
+        "ms": 16.423899999999776
+      },
+      {
+        "q": "camiseta que seca rápido",
+        "kind": "semantica",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.10471204188481675,
+        "ms": 27.237499999999272
+      },
+      {
+        "q": "tênis confortável para caminhada",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.056818181818181816,
+        "ms": 23.476299999999355
+      },
+      {
+        "q": "poltrona para sala",
+        "kind": "lexical",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.1941747572815534,
+        "ms": 17.124000000000706
+      },
+      {
+        "q": "celular barato",
+        "kind": "semantica",
+        "ndcg10": 0.16381826345696,
+        "rr": 0.14285714285714285,
+        "recall20": 0.01694915254237288,
+        "ms": 31.961299999999937
+      },
+      {
+        "q": "liquidificadr mondial",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 1,
+        "ms": 2.498399999999492
+      },
+      {
+        "q": "cadeira gamer reclinavel",
+        "kind": "digitacao",
+        "ndcg10": 1,
+        "rr": 1,
+        "recall20": 0.17094017094017094,
+        "ms": 18.185199999999895
+      }
+    ]
+  }
+]

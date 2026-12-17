@@ -1,0 +1,37 @@
+{
+  "name": "semantic-shelf",
+  "license": "SEE LICENSE IN LICENSE",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:cov": "vitest run --coverage",
+    "catalog:generate": "tsx scripts/generate-catalog.ts",
+    "db:up": "docker compose up -d",
+    "ingest": "tsx scripts/ingest.ts",
+    "eval": "tsx scripts/eval.ts && tsx scripts/chart.ts",
+    "api": "tsx apps/api/src/server.ts",
+    "chart": "tsx scripts/chart.ts",
+    "web": "pnpm --dir apps/web dev",
+    "bench": "tsx scripts/bench.ts",
+    "build": "pnpm --dir apps/web build"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "^12.2.0",
+    "@types/node": "^20.14.0",
+    "@types/pg": "^8.23.1",
+    "@vitest/coverage-v8": "^2.1.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.129.0",
+    "@fastify/cors": "^11.3.0",
+    "fastify": "^5.12.5",
+    "pg": "^8.23.0",
+    "zod": "^4.6.5"
+  }
+}
