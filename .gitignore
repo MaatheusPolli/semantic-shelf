@@ -41,3 +41,5 @@ docs/
 # Documentacao de desenvolvimento e saidas geradas
 coverage/
 .claude/
+# Catalogo sintetico gerado (reproduzivel com: pnpm catalog:generate)
+data/catalogo/
