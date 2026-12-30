@@ -1,16 +1,20 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import pg from 'pg';
 import {
   HashingEmbeddingProvider,
   PgProductStore,
   VoyageEmbeddingProvider,
+  catalogFormat,
   ingest,
+  parseCatalog,
   type EmbeddingProvider,
-  type Product,
 } from '../packages/core/src/index.js';
 
+// variáveis já definidas no ambiente têm prioridade sobre o .env
+if (existsSync('.env')) process.loadEnvFile('.env');
+
 const file = process.argv[2] ?? 'data/catalogo/produtos.json';
-const products = JSON.parse(readFileSync(file, 'utf8')) as Product[];
+const products = parseCatalog(readFileSync(file, 'utf8'), catalogFormat(file));
 
 const provider: EmbeddingProvider = process.env.VOYAGE_API_KEY
   ? new VoyageEmbeddingProvider(process.env.VOYAGE_API_KEY)

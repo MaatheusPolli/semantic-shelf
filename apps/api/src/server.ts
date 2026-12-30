@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import cors from '@fastify/cors';
 import Fastify, { type FastifyInstance } from 'fastify';
 import { pathToFileURL } from 'node:url';
@@ -17,6 +18,8 @@ export async function buildApp(ctx: AppContext, opts: { logger?: boolean } = {})
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
+  // variáveis já definidas no ambiente têm prioridade sobre o .env
+  if (existsSync('.env')) process.loadEnvFile('.env');
   const ctx = await createContext();
   const app = await buildApp(ctx, { logger: true });
   await app.listen({ port: Number(process.env.PORT ?? 3333), host: '0.0.0.0' });

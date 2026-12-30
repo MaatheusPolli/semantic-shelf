@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import pg from 'pg';
 import {
   EVAL_QUERIES,
@@ -10,6 +11,9 @@ import {
   percentile,
   search,
 } from '../packages/core/src/index.js';
+
+// variáveis já definidas no ambiente têm prioridade sobre o .env
+if (existsSync('.env')) process.loadEnvFile('.env');
 
 /**
  * Benchmark de latência da busca híbrida (sem rerank) no Postgres/pgvector.

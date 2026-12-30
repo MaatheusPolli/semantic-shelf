@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import {
   ClaudeReranker,
   HashingEmbeddingProvider,
@@ -18,6 +18,9 @@ import {
   type SearchDeps,
   type SystemReport,
 } from '../packages/core/src/index.js';
+
+// variáveis já definidas no ambiente têm prioridade sobre o .env
+if (existsSync('.env')) process.loadEnvFile('.env');
 
 const catalog = JSON.parse(readFileSync('data/catalogo/produtos.json', 'utf8')) as Product[];
 const labeled = labelCatalog(catalog);

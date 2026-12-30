@@ -76,6 +76,24 @@ pnpm ingest && pnpm api
 pnpm bench 50000                            # p50/p95/p99 da busca híbrida
 ```
 
+`pnpm api`, `ingest`, `eval` e `bench` leem o `.env` se ele existir (Node 20.12+); variáveis já definidas no ambiente têm prioridade. Com chaves no `.env`, `api` e `eval` passam a chamar os serviços pagos.
+
+### Catálogo próprio (CSV ou JSON)
+
+```bash
+pnpm ingest caminho/produtos.csv            # ou CATALOG_FILE=caminho/produtos.csv para a API
+```
+
+```csv
+id;name;brand;category;subcategory;price;inStock;description;attr.cor;attr.tamanho
+P1;Tênis de Corrida;Nike;Calçados;Tênis esportivo;299,90;sim;Leve e respirável;azul;42
+```
+
+- Obrigatórias: `id` (até 64 caracteres), `name`, `brand`, `category`, `price`. Opcionais: `subcategory`, `inStock` (padrão: sim), `description` e atributos em colunas `attr.<nome>`.
+- Separador `,` ou `;`, campos entre aspas (RFC 4180), UTF-8, preço `299.90` ou `299,90`.
+- JSON: lista de objetos com os mesmos campos (atributos em `attributes`).
+- O arquivo é validado por inteiro: uma linha inválida ou um `id` repetido rejeita a carga, com o número da linha.
+
 ### API
 
 | Rota | Descrição |
@@ -91,19 +109,19 @@ packages/core/src/  domain/ ports/ ingest/ search/ similar/ eval/ adapters/
 apps/api/           Fastify + Zod
 apps/web/           React + Vite + Tailwind
 scripts/            generate-catalog, ingest, eval, chart, bench
-tests/unit/         73 testes · tests/integration/ Testcontainers (pgvector)
+tests/unit/         unitários · tests/integration/ Testcontainers (pgvector)
 db/schema.sql       pgvector HNSW + tsvector GIN + unaccent
 ```
 
 ## Pendências conhecidas
 
-- **p95 < 150 ms em 50 mil produtos no Postgres: não medido.** O `scripts/bench.ts` está pronto, mas o ambiente de desenvolvimento não tem Docker. As latências em `report/eval.md` são do índice em memória e não servem como benchmark.
+- Latência no Postgres/pgvector (medição local de 20/10/2026, Docker, 50 mil produtos, 320 buscas híbridas sem rerank, embedding de fixture): p50 = 32,7 ms, p95 = 100,5 ms, p99 = 113,9 ms (meta: p95 < 150 ms). As latências em `report/eval.md` são do índice em memória e não servem como benchmark.
 - A avaliação com embeddings reais e rerank depende das chaves de API.
-- O teste de integração com Testcontainers é pulado sem Docker. Na CI (GitHub Actions) ele roda.
+- O teste de integração com Testcontainers é pulado sem Docker.
 
 ## Status
 
-Etapas 1 a 7 concluídas, com avaliação NDCG/MRR publicada em `report/eval.md`; 12 arquivos de teste passando.
+Etapas 1 a 7 concluídas, com avaliação NDCG/MRR publicada em `report/eval.md`; 14 arquivos de teste passando e 1 pulado sem Docker (30/12/2026).
 
 Pendências conhecidas:
 

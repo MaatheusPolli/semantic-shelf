@@ -72,6 +72,14 @@ describe('API', () => {
     expect((await get('/produtos/P00001/similares?k=0')).statusCode).toBe(400);
   });
 
+  it('CATALOG_FILE aceita CSV', async () => {
+    const file = join(tmpdir(), `shelf-api-${process.pid}.csv`);
+    writeFileSync(file, 'id;name;brand;category;price\nC1;Mouse Sem Fio;Logitech;Informática;89,90\n');
+    const ctx = await createContext({ CATALOG_FILE: file });
+    expect(ctx.facets).toEqual({ brands: ['Logitech'], categories: ['Informática'], price: { min: 89, max: 90 } });
+    await ctx.close();
+  });
+
   it('facetsOf', () => {
     expect(facetsOf(generateCatalog(10)).categories.length).toBeGreaterThan(0);
   });

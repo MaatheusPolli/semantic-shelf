@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
 import {
-  MODE_LABEL, facetsApi, searchApi, similarApi,
-  type DemoMode, type Facets, type Filters, type SearchResponse, type SearchResult,
+  MODE_LABEL, facetsApi, searchApi,
+  type DemoMode, type Facets, type Filters, type SearchResponse,
 } from './api';
 import { FacetFilters } from './components/FacetFilters';
 import { ModeToggle, type View } from './components/ModeToggle';
 import { ResultCard } from './components/ResultCard';
 import { SearchBar } from './components/SearchBar';
+import { loadSimilar, type Similar } from './similar';
 
 // classes literais para o Tailwind detectar no build
 const COMPARE_COLS: Record<number, string> = { 2: 'lg:grid-cols-2', 3: 'lg:grid-cols-3' };
@@ -22,7 +23,7 @@ export function App() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string>();
   const [showScores, setShowScores] = useState(true);
-  const [similar, setSimilar] = useState<{ id: string; results: SearchResult[] }>();
+  const [similar, setSimilar] = useState<Similar>();
 
   useEffect(() => {
     facetsApi().then(setFacets).catch(() => setError('API indisponível — rode `pnpm api`.'));
@@ -52,7 +53,7 @@ export function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [q, view, filters, rerankAvailable]);
 
-  const openSimilar = async (id: string) => setSimilar({ id, results: await similarApi(id) });
+  const openSimilar = async (id: string) => setSimilar(await loadSimilar(id));
   // o full-text não interpreta a consulta; mostra a interpretação do primeiro modo que interpreta
   const primary = modes.map((m) => data[m]).find((r) => r?.interpreted);
 
@@ -127,6 +128,7 @@ export function App() {
               <h2 className="font-medium">Veja também — similares a {similar.id}</h2>
               <button onClick={() => setSimilar(undefined)} className="text-sm text-stone-500 hover:underline">fechar</button>
             </div>
+            {similar.error && <p role="alert" className="rounded-md bg-rose-50 px-3 py-2 text-sm text-rose-800">{similar.error}</p>}
             <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {similar.results.map((r, i) => <ResultCard key={r.product.id} result={r} rank={i + 1} showScores={showScores} />)}
             </div>

@@ -8,7 +8,9 @@ import {
   PgSearchIndex,
   VoyageEmbeddingProvider,
   buildUnderstanding,
+  catalogFormat,
   ingest,
+  parseCatalog,
   type EmbeddingProvider,
   type Product,
   type SearchDeps,
@@ -43,7 +45,7 @@ export function facetsOf(catalog: Product[]): Facets {
  */
 export async function createContext(env = process.env): Promise<AppContext> {
   const catalogFile = env.CATALOG_FILE ?? 'data/catalogo/produtos.json';
-  const catalog = JSON.parse(readFileSync(catalogFile, 'utf8')) as Product[];
+  const catalog = parseCatalog(readFileSync(catalogFile, 'utf8'), catalogFormat(catalogFile));
   const embeddings: EmbeddingProvider = env.VOYAGE_API_KEY
     ? new VoyageEmbeddingProvider(env.VOYAGE_API_KEY)
     : new HashingEmbeddingProvider(1024);

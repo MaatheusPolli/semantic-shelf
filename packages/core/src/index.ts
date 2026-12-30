@@ -4,6 +4,7 @@ export * from './catalog/generate.js';
 export * from './ports/embedding.js';
 export * from './ports/product-store.js';
 export * from './ingest/enrich.js';
+export * from './ingest/parse-catalog.js';
 export * from './ingest/embed-batch.js';
 export * from './ingest/pipeline.js';
 export * from './adapters/hashing-embedding.js';
